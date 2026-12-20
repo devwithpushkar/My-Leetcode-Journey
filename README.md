@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2367-number-of-arithmetic-triplets](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2367-number-of-arithmetic-triplets) |
 | [2670-find-the-distinct-difference-array](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2670-find-the-distinct-difference-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2956-find-common-elements-between-two-arrays](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3483-unique-3-digit-even-numbers](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3483-unique-3-digit-even-numbers) |
 | [3524-find-x-value-of-array-i](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3524-find-x-value-of-array-i) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2367-number-of-arithmetic-triplets](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2367-number-of-arithmetic-triplets) |
 | [2670-find-the-distinct-difference-array](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2670-find-the-distinct-difference-array) |
+| [2956-find-common-elements-between-two-arrays](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3483-unique-3-digit-even-numbers](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3483-unique-3-digit-even-numbers) |
 ## Greedy
 |  |
