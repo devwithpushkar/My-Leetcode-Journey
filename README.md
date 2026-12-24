@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2367-number-of-arithmetic-triplets](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2367-number-of-arithmetic-triplets) |
 | [2540-minimum-common-value](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2540-minimum-common-value) |
 | [2670-find-the-distinct-difference-array](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2670-find-the-distinct-difference-array) |
@@ -355,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1512-number-of-good-pairs) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## String Matching
 |  |
