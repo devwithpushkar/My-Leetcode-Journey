@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2540-minimum-common-value) |
 | [2670-find-the-distinct-difference-array](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2670-find-the-distinct-difference-array) |
+| [2760-longest-even-odd-subarray-with-threshold](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -322,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2760-longest-even-odd-subarray-with-threshold](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
