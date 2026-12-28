@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3498-reverse-degree-of-a-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1732-find-the-highest-altitude](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/1991-find-the-middle-index-in-array) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3903-smallest-stable-index-i](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3904-smallest-stable-index-ii) |
 ## Math
