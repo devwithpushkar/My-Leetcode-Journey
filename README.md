@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2269-find-the-k-beauty-of-a-number](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/devwithpushkar/My-Leetcode-Journey/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
